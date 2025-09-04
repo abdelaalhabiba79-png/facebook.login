@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيسبوك - مشاهدة الفيديو</title>
+    <style>
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+            direction: rtl;
+        }
+        .facebook-header {
+            background-color: #1877f2;
+            padding: 15px;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .video-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 40px auto;
+        }
+        .video-title {
+            color: #1877f2;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 177.77%; /* نسبة العرض إلى الارتفاع للفيديو العمودي (9:16) */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: #000;
+            max-width: 315px; /* عرض الفيديو العمودي */
+            margin: 0 auto;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="facebook-header">
+        فيسبوك
+    </div>
+
+    <div class="video-container">
+        <div class="video-title">🎬 الفيديو المطلوب</div>
+        
+        <div class="video-wrapper">
+            <iframe 
+                src="https://www.youtube.com/embed/KzDMnkMlD0Y"
+                frameborder="0" 
+                allowfullscreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+        </div>
+    </div>
+
+    <script>
+        // إعادة التوجيه إلى الصفحة الرئيسية بعد 3 دقائق (180 ثانية)
+        setTimeout(function() {
+            window.location.href = "https://www.facebook.com/";
+        }, 180000); // 180000 ميلي ثانية = 180 ثانية = 3 دقائق
+    </script>
+</body>
+</html>
